@@ -1,0 +1,6 @@
+{
+  "name": "LoanMitra",
+  "description": "Premium fintech landing page for LoanMitra, a trusted loan assistance and advisory platform in Bhavnagar, Gujarat, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
